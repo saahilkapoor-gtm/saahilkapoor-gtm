@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Saahil
 
-<!--
-**saahilkapoorr/saahilkapoorr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Information Management and Technology senior at Syracuse (May 2027), looking for SDR roles.
 
-Here are some ideas to get you started:
+**SDR intern at Redrob, 2026**
+- 4,000+ cold calls
+- 68 SQLs
+- 20 partnership meetings
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also build tools around sales and GTM.
+
+## Projects
+
+- [Stackyard](https://github.com/saahilkapoorr/Stackyard): prototype of a B2B software marketplace fused with a company knowledge graph
