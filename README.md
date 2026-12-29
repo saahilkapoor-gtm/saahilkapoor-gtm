@@ -11,4 +11,5 @@ I also build tools around sales and GTM.
 
 ## Projects
 
+- [GTM Agent Console](https://github.com/saahilkapoorr/gtm-agent-console): prompt-chaining sales agent that drafts a target profile, ranked accounts and outreach emails
 - [Stackyard](https://github.com/saahilkapoorr/Stackyard): prototype of a B2B software marketplace fused with a company knowledge graph
