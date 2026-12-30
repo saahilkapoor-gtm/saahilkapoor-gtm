@@ -8,7 +8,7 @@ I'm an Information Management and Technology senior at Syracuse (May 2027), look
 - 68 SQLs
 - 20 partnership meetings
 
-I also build tools around sales and GTM.
+I also build tools around sales and GTM. More at **[saahilkapoorr.github.io](https://saahilkapoorr.github.io)**.
 
 ## Projects
 
