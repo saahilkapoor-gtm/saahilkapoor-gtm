@@ -8,10 +8,11 @@ I'm an Information Management and Technology senior at Syracuse (May 2027), look
 - 68 SQLs
 - 20 partnership meetings
 
-I also build tools around sales and GTM. More at **[saahilkapoorr.github.io](https://saahilkapoorr.github.io)**.
+I also build tools around sales, GTM and security. More at **[saahilkapoorr.github.io](https://saahilkapoorr.github.io)**.
 
 ## Projects
 
+- [VEX](https://github.com/saahilkapoorr/vex): clickable design prototype of a vulnerability scanner for whoever is on call ([live demo](https://saahilkapoorr.github.io/vex/app.html))
 - [GTM Funnel](https://github.com/saahilkapoorr/gtm-funnel): track target accounts through a funnel with scoring
 - [Cadence Mock Caller](https://github.com/saahilkapoorr/cadence-mock-caller): practice cold calls against an AI prospect
 - [Deal Desk](https://github.com/saahilkapoorr/deal-desk): AI coach for sales calls, with battle cards and post-call summaries
